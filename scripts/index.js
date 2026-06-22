@@ -5,7 +5,7 @@ const canvasC = document.getElementById('c');
 
 const config = {
   birthdate: 'Jun 22, 2026',
-  name: 'Umi Nur Zakatika'
+  name: 'UMI'
 };
 function hideEverything() {
   head.style.display = 'none';
