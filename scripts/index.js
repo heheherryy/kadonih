@@ -48,7 +48,7 @@ x = setInterval(function() {
     hw = w / 2, // half-width
     hh = h / 2,
     opts = {
-      strings: ['SELAMAT HARI', 'ULANG TAHUN', config.name],
+      strings: ['SELAMAT', 'NETES', config.name],
       charSize: 30,
       charSpacing: 35,
       lineHeight: 40,
